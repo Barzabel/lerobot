@@ -98,8 +98,11 @@ lerobot-eval \
 
 **Observations:**
 
-- `observation.image` — single camera view (`corner2`), 480x480 HWC uint8
+- `observation.image` — single camera view (`corner2`), 480x480 HWC uint8 by default
 - `observation.state` — 4-dim proprioceptive state (end-effector position + gripper)
+
+Set `--env.observation_width` and `--env.observation_height` to match the resolution used during training.
+For example, `--env.observation_width=160 --env.observation_height=96` produces images with shape `(96, 160, 3)`.
 
 **Actions:**
 
